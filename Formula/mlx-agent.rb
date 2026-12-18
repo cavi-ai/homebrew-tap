@@ -5,9 +5,9 @@ class MlxAgent < Formula
   include Language::Python::Virtualenv
 
   desc "Discover and serve local MLX models on Apple Silicon"
-  homepage "https://cavi-ai.xyz/products/mlx-agent/"
-  url "https://files.pythonhosted.org/packages/6a/38/1018a2a4e8eead678a8296acb2aa65bcbeb6b8e064163fbc51d0a4759f87/mlx_agent-0.14.0.tar.gz"
-  sha256 "2aa9da619f3a7815d639645f8ec0c700d40475c906a9c103e38d71bd241a571c"
+  homepage "https://github.com/cavi-ai/mlx-agent"
+  url "https://files.pythonhosted.org/packages/a4/1d/77c07fb1d249b050453491d2b590dc17b8c1417337a67fa1dfd14d6d7b99/mlx_agent-0.16.0.tar.gz"
+  sha256 "686ac353a1ec0c676ef99342f5e88db2022592a7fc3657c12f65a4724af9ecad"
   license "MIT"
 
   depends_on "python@3.15"
