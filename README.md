@@ -20,7 +20,7 @@ brew tap --custom-remote cavi-ai/tap https://cavi-ai.xyz/git/homebrew-tap.git
 | Formula | Installs | Platforms | Releases |
 |---|---|---|---|
 | `bobby-browser` | `bobby`, `mcp-gateway`, `acp-gateway` | macOS arm64, Linux x64 | [cavi-ai.xyz/runtimes/bobby-browser](https://cavi-ai.xyz/runtimes/bobby-browser/) |
-| `mcpeval` | `mcpeval`, `mcpeval-demo` | macOS arm64, Linux x64 | [crates.io/crates/mcpeval](https://crates.io/crates/mcpeval) |
+| `mcpeval` | `mcpeval`, `mcpeval-demo` | [cavi-ai/mcp-eval](https://github.com/cavi-ai/mcp-eval) |
 | `mlx-agent` | `mlx-agent`, `mlx-agent-mcp` | Python 3.15 | [pypi.org/project/mlx-agent](https://pypi.org/project/mlx-agent/) |
 
 `bobby-browser` and `mcpeval` install checksummed binaries from
